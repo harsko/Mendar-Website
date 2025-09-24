@@ -296,10 +296,10 @@ const NewFooter: React.FC<Props> = ({ data }) => {
                     <p className="mb-0">
                       {t("developedBy")}{" "}
                       <Link
-                        to="https://sta.sa/"
+                        to="https://brandraize.com/"
                         className="!underline !text-gray-500"
                       >
-                        StarTech
+                        Brandraize
                       </Link>
                     </p>
                   </div>
