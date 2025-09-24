@@ -1,0 +1,169 @@
+{
+  "Your Name": "Your Name",
+  "Send Message": "Send Message",
+  "Your Email Address": "Enter your email address",
+  "Your Phone Number": "Enter your phone number",
+  "Type Message": "Type of message",
+  "Privacy Policy": "Privacy Policy",
+  "copyright": "All Rights Reserved @ Mendar 2025. Trademark registered under .",
+  "developedBy": "Designed and Developed by ",
+  "Terms and Conditions": "Terms and Conditions",
+  "mendar-afrad": "Mendar Individuals",
+  "mendar-fani": "Mendar Technical",
+  "Download Our App": "Download Our App",
+  "terms": {
+    "returnToHomepage": "Return to Homepage",
+    "title": "Terms and Conditions - Mindar App",
+    "registration": {
+      "title": "Registration and Account Usage",
+      "content": "Registration on Mindar requires entering a valid and active mobile number to receive the verification code. Technicians are required to activate their accounts by uploading official documents (national ID/passport + personal photo). Users must keep their login information confidential and not share it with any third party. Mindar administration has the right to suspend or delete any account proven to be misused or providing false information."
+    },
+    "services": {
+      "title": "Services and Usage Method",
+      "content": "Customers can browse services, select the appropriate technician based on location and rating, and specify the suitable time. Mindar allows technicians to add their specializations and services and update their time availability. After confirming the booking, the technician is committed to attending at the specified time and providing the agreed service with the required quality."
+    },
+    "pricing": {
+      "title": "Prices and Payment",
+      "content": "Prices are displayed transparently within the app and may vary depending on the type of service or customer location. Payment can be made through the app using available electronic payment methods or in cash upon completion of the service. In case of cash payment, payment confirmation through the app is required to ensure the rights of both parties."
+    },
+    "ratings": {
+      "title": "Ratings and Reviews",
+      "content": "Customers are allowed to rate the technician after completing the service, and these ratings are displayed to the public. Publishing ratings containing abuse or misleading information is prohibited, and Mindar reserves the right to delete any non-compliant rating."
+    },
+    "cancellation": {
+      "title": "Cancellation Policy",
+      "content": "The customer has the right to cancel the order before a specified time from the appointment without fees, and after this time, cancellation fees may be imposed. In the event of technician delay or no-show, the customer can request a refund or reschedule the appointment."
+    },
+    "responsibility": {
+      "title": "Responsibility",
+      "content": "Mindar acts as an intermediary between the customer and the technician, and does not bear responsibility for direct or indirect damages resulting from the execution of the service. The technician bears full responsibility for the quality of work and any damage that may result from negligence or error in execution."
+    },
+    "intellectualProperty": {
+      "title": "Intellectual Property",
+      "content": "All rights related to content, design, and logos within the app are owned by Mindar company, and may not be used without written permission."
+    },
+    "amendments": {
+      "title": "Amendments to Terms",
+      "content": "Mindar administration reserves the right to modify these terms at any time. Users will be notified when any substantial changes are made. Continued use of the platform after modifications is considered acceptance of the new terms."
+    },
+    "contactUs": {
+      "title": "Contact Us",
+      "content": "For any inquiries or complaints, you can contact us through: ",
+      "link": "Contact Us"
+    }
+  },
+  "hero": {
+    "typeAnimation": {
+      "line1": "Smart solutions for home and professional services",
+      "line2": "Trusted and certified technicians at your service anytime",
+      "line3": "Order your services now... and experience the difference with Mindar!"
+    },
+    "appDownload": {
+      "individual": "Download Mindar for Individuals",
+      "individualApp": "Individual App",
+      "technician": "Download Mindar for Technicians",
+      "technicianApp": "Technician App"
+    },
+    "stats": {
+      "verifiedProviders": "Verified Providers",
+      "servicesCompleted": "Services Completed",
+      "reviewsGlobally": "Reviews Globally"
+    },
+    "reviews": "(255 reviews)",
+    "bookingsCompleted": "300 Booking Completed"
+  },
+  "work": {
+    "title": "How to register as a technician on",
+    "titleHighlight": "our platform?",
+    "subtitle": "Each step is designed to be easy and quick to ensure a successful start for you in providing your services!",
+    "step1": {
+      "title": "Register with your mobile number",
+      "description": "Enter your real mobile number to receive the activation code and complete registration within seconds."
+    },
+    "step2": {
+      "title": "Activate your membership",
+      "description": "Submit your official documents such as ID or passport photo, along with a personal photo – to verify your account and enhance customer trust in you."
+    },
+    "step3": {
+      "title": "Choose your services",
+      "description": "Specify the type of services you provide such as plumbing, electricity, furniture work and more – you can easily select more than one field."
+    },
+    "footer": "After completing the registration steps, you will start receiving customer requests directly –",
+    "footerHighlight": "in an organized and smooth way!"
+  },
+  "aboutUs": {
+    "title": "About Us",
+    "companyName": "Mindar",
+    "intro": {
+      "first": "At ",
+      "second": ", we believe that access to reliable professional services should be easy, fast, and secure. That's why we created an integrated digital platform that connects individuals with the best service providers in various fields — from home maintenance to specialized technical work — with just one click."
+    },
+    "vision": {
+      "title": "Our Vision",
+      "content": "To be the leading platform in Saudi Arabia for providing professional services through a smart digital experience that exceeds user expectations and supports local service providers."
+    },
+    "mission": {
+      "title": "Our Mission",
+      "point1": "Connect you with the nearest trusted service provider rated by customers.",
+      "point2": "Provide a secure environment for bookings and electronic payments.",
+      "point3": "Support technicians and professionals to increase their opportunities and improve the quality of their services."
+    },
+    "why": {
+      "title": "Why Mindar?",
+      "point1": "Wide base of certified providers",
+      "point2": "Real ratings and reviews system",
+      "point3": "Easy-to-use interface available in Arabic",
+      "point4": "24/7 technical support",
+      "point5": "Solutions designed to meet the needs of individuals and companies"
+    },
+    "closing": {
+      "first": "At",
+      "second": "we don't just connect you with the service...",
+      "highlight": "we give you peace of mind."
+    }
+  },
+  "downloadApp": {
+    "title": "Download Mandar App Now!",
+    "description": "Whether you're looking for a service or offering one — the Mandar app connects you easily with the other side. Two apps, one",
+    "highlight": "seamless experience",
+    "userAppTitle": "Mandar Users – Book the best professionals",
+    "providerAppTitle": "Mandar Providers – Offer your services and gain new opportunities"
+  },
+  "Brands": "Partners of Success",
+  "AllMandar": "All Mendar services",
+  "AllServices": "All services provided by the Mendar application",
+  "ViewAll": "View All",
+  "ShowLess": "Show Less",
+  "Loading": "Loading...",
+  "TechnicalSupport": "Technical Support",
+  "Who": "Who we are",
+  "Home": "Home",
+  "AboutUs": "About Us",
+  "PrivacyPolicy": "Privacy Policy",
+  "Terms": "Terms of use",
+  "ContactUs": "Contact Us",
+  "TheMendar": "The Mendar app is a smart platform specializing in providing home maintenance services and requesting technicians easily and quickly via mobile phone. The app allows users to request various maintenance services, such as electrical, plumbing, air conditioning, carpentry, and more. It also allows users to track the status of the request and evaluate it after completion.",
+  "Download": "Download the app",
+  "OurServices": "Our services",
+  "BusinessMendar": "Business Mendar",
+  "Phone": "Phone Number",
+  "Email": "Email",
+  "Address": "Address",
+  "Kingdom": "Kingdom of Saudi Arabia - Riyadh - King Abdulaziz Road (North Side)",
+  "orderServices": {
+    "sectionTitle": "Order Maintenance Services Easily",
+    "sectionSubtitle": "A simple and quick process designed to make your experience comfortable and hassle-free",
+    "step1": {
+      "title": "Register with Your Mobile Number",
+      "description": "Enter your mobile number and receive a verification code to activate your account in seconds."
+    },
+    "step2": {
+      "title": "Choose the Service and Suitable Technician",
+      "description": "Select the service you need, and find the technician closest to you via the map, with the ability to browse their ratings and choose a convenient time"
+    },
+    "step3": {
+      "title": "Confirm the Order and Begin Implementation",
+      "description": "Confirm your order and the technician will arrive at the specified time. You can pay through the app or choose cash payment with process documentation to protect your rights"
+    }
+  }
+}
